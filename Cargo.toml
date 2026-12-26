@@ -8,4 +8,5 @@ license = "MIT"
 authors = ["Fastforge <team@fastforge.dev>"]
 
 [dependencies]
-gpui = "0.2.2"
+gpui = "0.3"
+gpui_platform = "0.3"
