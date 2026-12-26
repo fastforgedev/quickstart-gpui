@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart GPUI
+  app_id: dev.fastforge.quickstart-gpui
+  description: Quickstart template for building, packaging, and publishing GPUI (Rust) apps with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>

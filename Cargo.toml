@@ -1,0 +1,11 @@
+[package]
+name = "quickstart-gpui"
+version = "0.1.0"
+edition = "2024"
+description = "Quickstart template for building, packaging, and publishing GPUI (Rust) apps with Fastforge"
+homepage = "https://fastforge.dev"
+license = "MIT"
+authors = ["Fastforge <team@fastforge.dev>"]
+
+[dependencies]
+gpui = "0.2.2"
